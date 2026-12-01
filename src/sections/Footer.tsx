@@ -178,7 +178,7 @@ export default function Footer() {
 
           <div className="flex items-center" style={{ gap: '24px' }}>
             <a
-              href="#"
+              href="/privacy"
               onClick={(e) => e.preventDefault()}
               className="no-underline"
               style={{ fontSize: '0.85rem', color: '#6B7280', transition: 'color 0.2s ease' }}
@@ -188,7 +188,7 @@ export default function Footer() {
               {translations.footer.privacy[lang]}
             </a>
             <a
-              href="#"
+              href="/terms"
               onClick={(e) => e.preventDefault()}
               className="no-underline"
               style={{ fontSize: '0.85rem', color: '#6B7280', transition: 'color 0.2s ease' }}
